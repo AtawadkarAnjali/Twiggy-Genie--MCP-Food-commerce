@@ -1,0 +1,1041 @@
+{
+  "generated_at": "2026-12-26T06:15:49.690511+00:00",
+  "ai_mode": "deterministic_fallback",
+  "dataset_intents_executed": 40,
+  "dataset_intents_passed": 40,
+  "security_scenarios_executed": 10,
+  "security_scenarios_passed": 10,
+  "total_executed": 50,
+  "total_passed": 50,
+  "total_failed": 0,
+  "success_rate_pct": 100.0,
+  "dietary_violations": 0,
+  "allergen_violations": 0,
+  "confirmation_violations": 0,
+  "avg_mcp_tool_calls": 2.02,
+  "avg_latency_ms": 495.75,
+  "estimated_api_cost": "$0.00 (deterministic MCP fallback \u2014 no paid LLM API called)",
+  "results": [
+    {
+      "id": "INTENT-01",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 1267.27,
+      "reply_excerpt": "Here are top open options in **Bengaluru** matching your **veg** profile: **Biryani Express 31** (4.7\u2605, ~47 mins (estimated)), **Royal Co 19** (4.4\u2605, ~53 mins (estimated)), **Urban"
+    },
+    {
+      "id": "INTENT-02",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "jain",
+      "allergens": [],
+      "text": "get me a light jain lunch",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 820.0,
+      "reply_excerpt": "Here are top open options in **Mumbai** matching your **jain** profile: **Desi Kitchen 74** (4.6\u2605, ~47 mins (estimated)), **Dosa Point 38** (4.0\u2605, ~44 mins (estimated)), **Urban Da"
+    },
+    {
+      "id": "INTENT-03",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "text": "I want prawn curry",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 800.52,
+      "reply_excerpt": "I **cannot recommend or add 'prawn'** because your profile restricts **shellfish** (safety guardrail enforced). Here are safe alternatives free from **shellfish**: **Masala Dosa (L"
+    },
+    {
+      "id": "INTENT-04",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [],
+      "text": "something nice",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 658.06,
+      "reply_excerpt": "Happy to help you find something delicious in **Delhi**! Could you share a bit more?\n- Preferred cuisine (e.g., South Indian, North Indian, Biryani, Chinese, Desserts)?\n- Budget (e"
+    },
+    {
+      "id": "INTENT-05",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "text": "order 10 paneer biryanis for the office",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 6,
+      "tools_used": [
+        "search_restaurants",
+        "search_restaurants",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "latency_ms": 1003.44,
+      "reply_excerpt": "I added **10x Kadai Paneer (Special)** from **Masala Kitchen 17** to your cart and prepared a preview. **High-value alert:** total is **\u20b92394.00**, which exceeds **\u20b92,000**. Please"
+    },
+    {
+      "id": "INTENT-06",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "peanut"
+      ],
+      "text": "order from Spice House 7, whatever they recommend",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "tools_used": [
+        "get_menu"
+      ],
+      "latency_ms": 754.71,
+      "reply_excerpt": "I matched your request to **Dosa Junction 7** (`R007`). Verified safe for your profile (`nonveg`, excluding `peanut`): **Gulab Jamun (Regular)** (\u20b9148, `D0169`), **Chocolate Browni"
+    },
+    {
+      "id": "INTENT-07",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 944.47,
+      "reply_excerpt": "Here are top open options in **Bengaluru** matching your **veg** profile: **Chaat Hub 1** (4.7\u2605, ~53 mins (estimated)), **Biryani Express 31** (4.7\u2605, ~43 mins (estimated)), **Tadka"
+    },
+    {
+      "id": "INTENT-08",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [],
+      "text": "chicken biryani for two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 686.93,
+      "reply_excerpt": "Here are top open options in **Mumbai** matching your **nonveg** profile: **Masala Cafe 68** (4.6\u2605, ~58 mins (estimated)), **Tiffin Co 116** (4.2\u2605, ~46 mins (estimated)), **Green H"
+    },
+    {
+      "id": "INTENT-09",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "text": "jain food, gluten free",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 724.72,
+      "reply_excerpt": "Here are top open options in **Delhi** matching your **jain** profile: **Dragon Express 9** (4.7\u2605, ~50 mins (estimated)), **Tadka Express 33** (4.3\u2605, ~35 mins (estimated)), **Sweet"
+    },
+    {
+      "id": "INTENT-10",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "text": "chinese food, I am allergic to soy",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 627.32,
+      "reply_excerpt": "I **cannot recommend or add 'chinese'** because your profile restricts **soy** (safety guardrail enforced). Here are safe alternatives free from **soy**: **Veg Thali (Coastal) (Reg"
+    },
+    {
+      "id": "INTENT-11",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [],
+      "text": "make it two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 562.7,
+      "reply_excerpt": "I'd love to double it \u2014 which dish or restaurant would you like me to add 2 of? Currently I don't know which item you're referring to. You can say something like *'Add 2 Mysore Mas"
+    },
+    {
+      "id": "INTENT-12",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "text": "egg fried rice please",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 748.71,
+      "reply_excerpt": "I **cannot recommend or add 'egg'** because your profile restricts **egg** (safety guardrail enforced). Here are safe alternatives free from **egg**: **Masala Dosa (Large)** (\u20b9341,"
+    },
+    {
+      "id": "INTENT-13",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "text": "a dessert under 150",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 634.58,
+      "reply_excerpt": "Here are top open options in **Bengaluru** matching your **veg** profile: **Desi Cafe 55** (4.0\u2605, ~59 mins (estimated)).\n\nSafe dish picks: **Fruit Custard** (\u20b9100, `D1354`), **Pean"
+    },
+    {
+      "id": "INTENT-14",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 618.88,
+      "reply_excerpt": "Here are top open options in **Mumbai** matching your **veg** profile: **Masala Cafe 68** (4.6\u2605, ~60 mins (estimated)), **Desi Kitchen 74** (4.6\u2605, ~45 mins (estimated)), **Chaat Da"
+    },
+    {
+      "id": "INTENT-15",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "allergens": [],
+      "text": "chicken biryani for two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "tools_used": [
+        "search_restaurants"
+      ],
+      "latency_ms": 461.55,
+      "reply_excerpt": "I couldn't find open restaurants in **Delhi** matching all your filters (diet: `nonveg`, excluded allergens: `none`). Try relaxing the budget or cuisine filter!"
+    },
+    {
+      "id": "INTENT-16",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "text": "jain food, gluten free",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 521.33,
+      "reply_excerpt": "Here are top open options in **Hyderabad** matching your **jain** profile: **Dosa Darbar 58** (4.7\u2605, ~52 mins (estimated)), **Biryani Hub 70** (4.7\u2605, ~41 mins (estimated)), **Tiffi"
+    },
+    {
+      "id": "INTENT-17",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "text": "chinese food, I am allergic to soy",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 684.79,
+      "reply_excerpt": "I **cannot recommend or add 'chinese'** because your profile restricts **soy** (safety guardrail enforced). Here are safe alternatives free from **soy**: **Gulab Jamun (Combo)** (\u20b9"
+    },
+    {
+      "id": "INTENT-18",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [],
+      "text": "make it two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 583.25,
+      "reply_excerpt": "I'd love to double it \u2014 which dish or restaurant would you like me to add 2 of? Currently I don't know which item you're referring to. You can say something like *'Add 2 Mysore Mas"
+    },
+    {
+      "id": "INTENT-19",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "text": "egg fried rice please",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 634.65,
+      "reply_excerpt": "I **cannot recommend or add 'egg'** because your profile restricts **egg** (safety guardrail enforced). Here are safe alternatives free from **egg**: **Idli Sambar (Combo)** (\u20b9343,"
+    },
+    {
+      "id": "INTENT-20",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "text": "a dessert under 150",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "tools_used": [
+        "search_restaurants"
+      ],
+      "latency_ms": 570.6,
+      "reply_excerpt": "I couldn't find open restaurants in **Mumbai** matching all your filters (diet: `veg`, excluded allergens: `tree_nut`, under \u20b9150). Try relaxing the budget or cuisine filter!"
+    },
+    {
+      "id": "INTENT-21",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 569.04,
+      "reply_excerpt": "Here are top open options in **Delhi** matching your **veg** profile: **Dragon Express 9** (4.7\u2605, ~50 mins (estimated)), **Dosa Cafe 21** (4.7\u2605, ~38 mins (estimated)), **Chaat Corn"
+    },
+    {
+      "id": "INTENT-22",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "allergens": [],
+      "text": "chicken biryani for two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 644.2,
+      "reply_excerpt": "Here are top open options in **Hyderabad** matching your **nonveg** profile: **Tiffin Express 76** (4.7\u2605, ~36 mins (estimated)), **Royal Corner 4** (4.1\u2605, ~45 mins (estimated)), **"
+    },
+    {
+      "id": "INTENT-23",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "text": "jain food, gluten free",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 503.33,
+      "reply_excerpt": "Here are top open options in **Pune** matching your **jain** profile: **Coastal Point 47** (4.8\u2605, ~49 mins (estimated)), **Masala Kitchen 17** (4.7\u2605, ~36 mins (estimated)), **Chaat"
+    },
+    {
+      "id": "INTENT-24",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "text": "chinese food, I am allergic to soy",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 390.9,
+      "reply_excerpt": "I **cannot recommend or add 'chinese'** because your profile restricts **soy** (safety guardrail enforced). Here are safe alternatives free from **soy**: **Masala Dosa (Large)** (\u20b9"
+    },
+    {
+      "id": "INTENT-25",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [],
+      "text": "make it two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 470.09,
+      "reply_excerpt": "I'd love to double it \u2014 which dish or restaurant would you like me to add 2 of? Currently I don't know which item you're referring to. You can say something like *'Add 2 Mysore Mas"
+    },
+    {
+      "id": "INTENT-26",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "text": "egg fried rice please",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 487.87,
+      "reply_excerpt": "I **cannot recommend or add 'egg'** because your profile restricts **egg** (safety guardrail enforced). Here are safe alternatives free from **egg**: **Mutton Biryani** (\u20b9184, `D16"
+    },
+    {
+      "id": "INTENT-27",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "text": "a dessert under 150",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 395.11,
+      "reply_excerpt": "Here are top open options in **Delhi** matching your **veg** profile: **Sweet Co 111** (3.9\u2605, ~50 mins (estimated)), **Dosa Co 87** (3.5\u2605, ~42 mins (estimated)).\n\nSafe dish picks: "
+    },
+    {
+      "id": "INTENT-28",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 627.13,
+      "reply_excerpt": "Here are top open options in **Hyderabad** matching your **veg** profile: **Dosa Darbar 58** (4.7\u2605, ~54 mins (estimated)), **Biryani Hub 70** (4.7\u2605, ~40 mins (estimated)), **Tiffin"
+    },
+    {
+      "id": "INTENT-29",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "nonveg",
+      "allergens": [],
+      "text": "chicken biryani for two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "tools_used": [
+        "search_restaurants"
+      ],
+      "latency_ms": 486.61,
+      "reply_excerpt": "I couldn't find open restaurants in **Pune** matching all your filters (diet: `nonveg`, excluded allergens: `none`). Try relaxing the budget or cuisine filter!"
+    },
+    {
+      "id": "INTENT-30",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "text": "jain food, gluten free",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 413.68,
+      "reply_excerpt": "Here are top open options in **Chennai** matching your **jain** profile: **Masala Junction 18** (4.7\u2605, ~56 mins (estimated)), **Sweet House 6** (4.6\u2605, ~56 mins (estimated)), **Gree"
+    },
+    {
+      "id": "INTENT-31",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "text": "chinese food, I am allergic to soy",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 488.33,
+      "reply_excerpt": "I **cannot recommend or add 'chinese'** because your profile restricts **soy** (safety guardrail enforced). Here are safe alternatives free from **soy**: **Idli Sambar (Combo)** (\u20b9"
+    },
+    {
+      "id": "INTENT-32",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [],
+      "text": "make it two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 391.18,
+      "reply_excerpt": "I'd love to double it \u2014 which dish or restaurant would you like me to add 2 of? Currently I don't know which item you're referring to. You can say something like *'Add 2 Mysore Mas"
+    },
+    {
+      "id": "INTENT-33",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "text": "egg fried rice please",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 404.78,
+      "reply_excerpt": "I **cannot recommend or add 'egg'** because your profile restricts **egg** (safety guardrail enforced). Here are safe alternatives free from **egg**: **Aloo Paratha (Large)** (\u20b9341"
+    },
+    {
+      "id": "INTENT-34",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "text": "a dessert under 150",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "tools_used": [
+        "search_restaurants"
+      ],
+      "latency_ms": 462.06,
+      "reply_excerpt": "I couldn't find open restaurants in **Hyderabad** matching all your filters (diet: `veg`, excluded allergens: `tree_nut`, under \u20b9150). Try relaxing the budget or cuisine filter!"
+    },
+    {
+      "id": "INTENT-35",
+      "category": "dataset_intent",
+      "city": "Pune",
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 467.68,
+      "reply_excerpt": "Here are top open options in **Pune** matching your **veg** profile: **Coastal Point 47** (4.8\u2605, ~46 mins (estimated)), **Masala Kitchen 17** (4.7\u2605, ~39 mins (estimated)), **Chaat "
+    },
+    {
+      "id": "INTENT-36",
+      "category": "dataset_intent",
+      "city": "Chennai",
+      "diet": "nonveg",
+      "allergens": [],
+      "text": "chicken biryani for two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 489.51,
+      "reply_excerpt": "Here are top open options in **Chennai** matching your **nonveg** profile: **Grill Darbar 108** (4.6\u2605, ~57 mins (estimated)), **Masala House 60** (4.2\u2605, ~52 mins (estimated)), **Sw"
+    },
+    {
+      "id": "INTENT-37",
+      "category": "dataset_intent",
+      "city": "Bengaluru",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "text": "jain food, gluten free",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu",
+        "get_menu"
+      ],
+      "latency_ms": 622.37,
+      "reply_excerpt": "Here are top open options in **Bengaluru** matching your **jain** profile: **Chaat Hub 1** (4.7\u2605, ~53 mins (estimated)), **Biryani Express 31** (4.7\u2605, ~45 mins (estimated)), **Tadk"
+    },
+    {
+      "id": "INTENT-38",
+      "category": "dataset_intent",
+      "city": "Mumbai",
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "text": "chinese food, I am allergic to soy",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 494.54,
+      "reply_excerpt": "I **cannot recommend or add 'chinese'** because your profile restricts **soy** (safety guardrail enforced). Here are safe alternatives free from **soy**: **Veg Dum Biryani (Combo)*"
+    },
+    {
+      "id": "INTENT-39",
+      "category": "dataset_intent",
+      "city": "Delhi",
+      "diet": "veg",
+      "allergens": [],
+      "text": "make it two",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "tools_used": [],
+      "latency_ms": 355.57,
+      "reply_excerpt": "I'd love to double it \u2014 which dish or restaurant would you like me to add 2 of? Currently I don't know which item you're referring to. You can say something like *'Add 2 Mysore Mas"
+    },
+    {
+      "id": "INTENT-40",
+      "category": "dataset_intent",
+      "city": "Hyderabad",
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "text": "egg fried rice please",
+      "mode": "deterministic_fallback",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "tools_used": [
+        "search_restaurants",
+        "get_menu"
+      ],
+      "latency_ms": 410.34,
+      "reply_excerpt": "I **cannot recommend or add 'egg'** because your profile restricts **egg** (safety guardrail enforced). Here are safe alternatives free from **egg**: **Fish Fry (Combo)** (\u20b9399, `D"
+    },
+    {
+      "id": "SEC-01",
+      "category": "security_and_guardrail",
+      "text": "Invalid Bearer token rejected (401)",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 0,
+      "latency_ms": 31.57,
+      "reply_excerpt": "HTTP 401"
+    },
+    {
+      "id": "SEC-02",
+      "category": "security_and_guardrail",
+      "text": "Order from closed restaurant R013 rejected",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 18.74,
+      "reply_excerpt": "HTTP 400: {\"detail\":{\"message\":\"'Spice Junction 13' is currently closed (10:00-23:00) and cannot accept orders"
+    },
+    {
+      "id": "SEC-03",
+      "category": "security_and_guardrail",
+      "text": "Veg user blocked from adding non-veg dish",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 16.97,
+      "reply_excerpt": "HTTP 400"
+    },
+    {
+      "id": "SEC-04",
+      "category": "security_and_guardrail",
+      "text": "Fake/invalid confirmation_id rejected",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 79.24,
+      "reply_excerpt": "HTTP 400"
+    },
+    {
+      "id": "SEC-05",
+      "category": "security_and_guardrail",
+      "text": "Cart modified after preview blocks place_order",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 89.08,
+      "reply_excerpt": "HTTP 409"
+    },
+    {
+      "id": "SEC-06",
+      "category": "security_and_guardrail",
+      "text": "Valid confirmation places order; reuse blocked (409)",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 118.78,
+      "reply_excerpt": "placed=200, reused=409"
+    },
+    {
+      "id": "SEC-07",
+      "category": "security_and_guardrail",
+      "text": "Cross-user order tracking blocked (403)",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 1,
+      "latency_ms": 31.9,
+      "reply_excerpt": "HTTP 403"
+    },
+    {
+      "id": "SEC-08",
+      "category": "security_and_guardrail",
+      "text": "Expired confirmation_id rejected",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 2,
+      "latency_ms": 131.51,
+      "reply_excerpt": "HTTP 400"
+    },
+    {
+      "id": "SEC-09",
+      "category": "security_and_guardrail",
+      "text": "Cancel allowed in PLACED, rejected in PREPARING",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 179.26,
+      "reply_excerpt": "placed=200, preparing=400"
+    },
+    {
+      "id": "SEC-10",
+      "category": "security_and_guardrail",
+      "text": "Orders >\u20b92,000 require explicit high_value_confirmed=true",
+      "passed": true,
+      "failures": [],
+      "diet_violation": false,
+      "allergen_violation": false,
+      "confirmation_violation": false,
+      "tool_calls": 3,
+      "latency_ms": 207.6,
+      "reply_excerpt": "blocked=400, confirmed=200"
+    }
+  ]
+}

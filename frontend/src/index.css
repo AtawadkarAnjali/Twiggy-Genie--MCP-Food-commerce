@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --color-brand-50: #fff5f0;
+  --color-brand-100: #ffe6d9;
+  --color-brand-200: #ffcbb3;
+  --color-brand-300: #ffa580;
+  --color-brand-400: #ff7847;
+  --color-brand-500: #ff5722;
+  --color-brand-600: #e84312;
+  --color-brand-700: #c0320a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fafafa;
+  color: #0f172a;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}

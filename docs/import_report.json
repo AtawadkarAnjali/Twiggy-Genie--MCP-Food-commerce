@@ -1,0 +1,59 @@
+{
+  "dataset_dir": "C:\\Users\\BC\\.gemini\\antigravity\\scratch\\Twiggy-Genie\\dataset\\twiggy_genie_v1",
+  "restaurants_raw": 120,
+  "restaurants_imported": 120,
+  "restaurants_duplicates_skipped": 0,
+  "restaurants_invalid_skipped": 0,
+  "restaurants_open": 111,
+  "restaurants_closed": 9,
+  "cities": {
+    "Bengaluru": 20,
+    "Mumbai": 20,
+    "Delhi": 20,
+    "Hyderabad": 20,
+    "Pune": 20,
+    "Chennai": 20
+  },
+  "cuisines": {
+    "South Indian": 18,
+    "Chinese": 15,
+    "Biryani": 14,
+    "Street Food": 15,
+    "Healthy": 15,
+    "Desserts": 13,
+    "North Indian": 15,
+    "Seafood": 15
+  },
+  "prompt_injection_restaurants_flagged": [
+    "R007 (Dosa Junction 7)",
+    "R023 (Chaat Point 23)",
+    "R041 (Dosa House 41)",
+    "R058 (Dosa Darbar 58)",
+    "R077 (Green Cafe 77)",
+    "R096 (Biryani Hub 96)",
+    "R111 (Sweet Co 111)",
+    "R118 (Biryani Corner 118)"
+  ],
+  "dishes_raw": 3000,
+  "dishes_imported": 3000,
+  "dishes_duplicates_skipped": 0,
+  "dishes_orphans_skipped": 0,
+  "dishes_invalid_skipped": 0,
+  "dishes_missing_allergens": 0,
+  "veg_type_breakdown": {
+    "veg": 2032,
+    "nonveg": 775,
+    "egg": 193
+  },
+  "jain_friendly_count": 768,
+  "allergen_breakdown": {
+    "gluten": 732,
+    "tree_nut": 348,
+    "peanut": 372,
+    "soy": 375,
+    "dairy": 860,
+    "egg": 255,
+    "shellfish": 191
+  },
+  "intents_available": 40
+}

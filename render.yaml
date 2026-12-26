@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: twiggy-genie-backend
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/import_dataset.py
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: ORDER_SIMULATOR_ENABLED
+        value: "true"
+      - key: ORDER_STAGE_INTERVAL_SECONDS
+        value: "20"
