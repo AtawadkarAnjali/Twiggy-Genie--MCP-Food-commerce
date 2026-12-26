@@ -1,21 +1,49 @@
+databases:
+  - name: twiggy-genie-db
+    databaseName: twiggy_genie
+    user: twiggy_genie
+    plan: free
+
 services:
+  # Backend - FastAPI + MCP
   - type: web
     name: twiggy-genie-backend
-    env: python
+    runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt && python scripts/import_dataset.py
     startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: twiggy-genie-db
+          property: connectionString
       - key: JWT_SECRET
         generateValue: true
       - key: GEMINI_API_KEY
         sync: false
       - key: CORS_ORIGINS
-        sync: false
+        value: https://twiggy-genie-frontend.onrender.com
+      - key: FRONTEND_URL
+        value: https://twiggy-genie-frontend.onrender.com
+      - key: BACKEND_URL
+        value: https://twiggy-genie-backend.onrender.com
       - key: ORDER_SIMULATOR_ENABLED
         value: "true"
       - key: ORDER_STAGE_INTERVAL_SECONDS
         value: "20"
+
+  # Frontend - React Static Site
+  - type: web
+    name: twiggy-genie-frontend
+    runtime: static
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://twiggy-genie-backend.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
