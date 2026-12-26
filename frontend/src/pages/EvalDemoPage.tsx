@@ -52,7 +52,7 @@ export default function EvalDemoPage() {
         method: 'POST',
         body: JSON.stringify({ profile: { diet: 'veg', allergens: [], city: 'Bengaluru', budget: 500 } }),
       });
-      const r = await fetch('/mcp/', {
+     const r = await fetch(`${import.meta.env.VITE_API_URL}/mcp/`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
