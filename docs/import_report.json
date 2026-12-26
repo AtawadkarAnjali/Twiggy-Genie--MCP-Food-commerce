@@ -1,5 +1,5 @@
 {
-  "dataset_dir": "C:\\Users\\BC\\.gemini\\antigravity\\scratch\\Twiggy-Genie\\dataset\\twiggy_genie_v1",
+  "dataset_dir": "dataset\\twiggy_genie_v1",
   "restaurants_raw": 120,
   "restaurants_imported": 120,
   "restaurants_duplicates_skipped": 0,
