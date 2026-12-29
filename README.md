@@ -2,6 +2,8 @@
 
 **India AI Open — Round 2 (AI Engineer Build Submission)**
 
+**Deployed - https://twiggy-genie-frontend-s7um.onrender.com/**
+
 Twiggy Genie is a complete, safety-first conversational food-ordering platform combining three unified components over a single database, authentication layer, and business-logic engine:
 
 1. **Twiggy Commerce API (`backend/`)** — FastAPI REST backend seeded with the official Twiggy dataset (`120` restaurants, `3,000` dishes, `6` Indian cities).
